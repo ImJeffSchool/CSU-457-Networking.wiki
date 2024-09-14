@@ -4,17 +4,25 @@
 Chris Beall, Ben Ayala, Jeffrey Markham
 
 ## Objectives
-[Briefly describe the goal of the project. What problem are you trying to solve or what functionality are you aiming to achieve?] 
+To develop a python-based simple multiplayer online game using a client-server architecture, teaching fundamental concepts of networking and socket programming in a hands-on manner. The basic form of this game has to include atleast two players. This game will involve a client-server architecture, where the server is going to listen to incoming connections and respond to clients.
 
 ## Scope
 **Inclusions**
 - [List the specific tasks, features, or components that will be included in the project.]
+- A server-client architecture
+- Game logic (each player will alternatively take turns, a winning condition and draw conditions)
+- Multiplayer Capabilities - The game will allow multiple clients to connect and play against each other
+- Various Error Handling (graceful handling of common errors)
 
 **Exclusions**
 - [List any tasks, features, or components that will not be included in the project.]
+- a functioning GUI (Game will be played within the command line)
 
 ## Deliverables
 - [List the expected outputs or deliverables from the project, such as a working Python script, documentation, or presentations.]
+- Source Code
+- Source Code Documentation
+- 
 
 ## Timeline
 **Key Milestones:**
@@ -25,8 +33,14 @@ Chris Beall, Ben Ayala, Jeffrey Markham
 ## Technical Requirements
 **Hardware:**
 - [Specify any hardware requirements, such as servers, networking equipment, or specific devices.]
+
 **Software:**
 - [List the necessary software tools, programming languages (Python), libraries (socket, threading, etc.), and operating systems.]
+- Python
+- Socket Programming
+- Windows 11
+- Linux
+- VSCode 
 
 ## Assumptions
 - [State any assumptions that are being made about the project, such as network connectivity or availability of resources.]
