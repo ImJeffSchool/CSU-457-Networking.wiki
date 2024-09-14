@@ -47,6 +47,16 @@ To develop a python-based simple multiplayer online game using a client-server a
 - Windows 11
 - Linux
 - VSCode 
+- Implement client-server architecture capable of at least two simultaneous clients
+- Client must take the following arguments:
+  - -h (help show the player how to connect, and play)
+  - -i ip address of the server (required argument)
+  - -p listening port of the server]
+  - -n DNS name of the server
+- Server must take the following arguments
+  - -h (help show the user how to run the server)
+  - -i host-ip
+  - -p port
 
 ## Assumptions
 - [State any assumptions that are being made about the project, such as network connectivity or availability of resources.]
