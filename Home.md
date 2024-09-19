@@ -4,28 +4,30 @@
 Chris Beall, Ben Ayala, Jeffrey Markham
 
 ## Objectives
-To develop a python-based simple multiplayer online game using a client-server architecture, teaching fundamental concepts of networking and socket programming in a hands-on manner. The basic form of this game has to include atleast two players. This game will involve a client-server architecture, where the server is going to listen to incoming connections and respond to clients.
+To develop a python-based simple multiplayer online trivia game using a client-server architecture. In essence, this game will mirror the content of the game show, "Jeopardy." The game will teach fundamental concepts of networking and socket programming in a hands-on manner. The basic form of this game has to include a minimum of two players and a maximum of four players. This game will involve a client-server architecture, where the server is going to listen to incoming connections and respond to clients.
 
 ## Scope
 **Inclusions**
-- [List the specific tasks, features, or components that will be included in the project.]
 - A server-client architecture
-- Game logic (each player will alternatively take turns, a winning condition and draw conditions)
-- Multiplayer Capabilities - The game will allow multiple clients to connect and play against each other
-- Various Error Handling (graceful handling of common errors)
+- A clearly defined messaging protocol for the client-server architecture
+- Game logic: each player will alternate in taking turns. During a player's turn, that player will choose a category and a dollar amount. The game will then respond to this player's selection by displaying a corresponding trivia question. 
+- Multiplayer Capabilities: The game will allow multiple clients to connect and play against each other in a turn-based fashion.
+- Various Error Handling (graceful handling of common errors) and informative error messages to the user
+- Synchronized game state accross all clients
+- Network connectivity implements either symmetric or asymmetric encryption
+- Player disconnections should be handled gracefully
+
 
 **Exclusions**
-- [List any tasks, features, or components that will not be included in the project.]
-- a functioning GUI (Game will be played within the command line)
+- Additional features within the GUI such as "invite friends" or "play against CPU". The UI for this project should be a simple web UI
 
 ## Deliverables
-- [List the expected outputs or deliverables from the project, such as a working Python script, documentation, or presentations.]
 - Source Code
 - Source Code Documentation
+- Presentation of the project
 
 ## Timeline
 **Key Milestones:**
-- [Outline the major milestones or checkpoints throughout the project, with estimated completion dates.]
 - Sprint 0: Form teams, Setup Tools, Submit SOW
 - Sprint 1: Socket Programming, TCP Client Server (Sept 22-Oct 06)
 - Sprint 2:  Develop Game Message Protocol, Manage Client connections (Oct 06-Oct 20)
@@ -34,11 +36,25 @@ To develop a python-based simple multiplayer online game using a client-server a
 - Sprint 5: Implement Error Handling and Testing (Nov 17-Dec 6)
 
 **Task Breakdown:**
-- [Create a detailed breakdown of tasks, assigning estimated hours or days to each.]
+- Sprint 0: Form teams, Setup Tools, Submit SOW
+  - Import SOW markdown into github (0 hours)
+  - Import readme into github (0 hours)
+  - Setup version control in github (0 hours)
+- Sprint 1: Socket Programming, TCP Client Server (Sept 22-Oct 06)
+  - Add tasks to this as more information becomes available
+- Sprint 2:  Develop Game Message Protocol, Manage Client connections (Oct 06-Oct 20)
+  - Add tasks to this as more information becomes available
+- Sprint 3:  Multi-player functionality, Synchronize state across clients. (Oct 20-Nov 03)
+  - Add tasks to this as more information becomes available
+- Sprint 4:  Game play, Game State (Nov 03-Nov 17)
+  - Add tasks to this as more information becomes available
+- Sprint 5: Implement Error Handling and Testing (Nov 17-Dec 6)
+  - Add tasks to this as more information becomes available
 
 ## Technical Requirements
 **Hardware:**
 - [Specify any hardware requirements, such as servers, networking equipment, or specific devices.]
+
 
 **Software:**
 - [List the necessary software tools, programming languages (Python), libraries (socket, threading, etc.), and operating systems.]
@@ -62,10 +78,18 @@ To develop a python-based simple multiplayer online game using a client-server a
 - [State any assumptions that are being made about the project, such as network connectivity or availability of resources.]
 
 ## Roles and Responsibilities
-- [Define the roles of team members, including project manager, developers, testers, etc., and their responsibilities.]
+- Primarlity, it is the responsibility of person to develop and test code for this project
+- Ben Alaya (Developer)
+  - Responsibilities: Developing code, testing code
+- Jeff Markham (Developer)
+  - Responsibilities: Developing code, testing code 
+- Chris Beall (Developer)
+  - Responsibilities: Developing code, testing code
 
 ## Communication Plan
-- [Outline the communication channels and frequency for project updates, meetings, and decision-making.]
+- Our team's primary communication channel will be discord. 
+- Given that each sprint is two weeks long, the frequency of team meetings should be twice a week
+- Decision making will be team-based, and as such, each team member's input will be considered equally in terms of design choices, code assignment, etc
 
 ## Additional Notes
 - [Include any other relevant information or considerations that are specific to your project.]
