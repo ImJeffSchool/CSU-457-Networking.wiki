@@ -4,7 +4,7 @@
 Chris Beall, Ben Ayala, Jeffrey Markham
 
 ## Objectives
-To develop a python-based simple multiplayer online trivia game using a client-server architecture. In essence, this game will mirror the content of the game show, "Jeopardy." The game will teach fundamental concepts of networking and socket programming in a hands-on manner. The basic form of this game has to include a minimum of two players and a maximum of four players. This game will involve a client-server architecture, where the server is going to listen to incoming connections and respond to clients.
+To develop a python-based simple multiplayer online trivia game using a client-server architecture. In essence, this game will mirror the content of the game show, "Jeopardy." Implementing the game will teach fundamental concepts of networking and socket programming in a hands-on manner. The basic form of this game will include a minimum of two players and a maximum of four players, with the server acting as the "host". This game will involve a client-server architecture, where the server is going to listen to incoming connections and respond to clients. In a round-robin fashion, players will take turns selecting categories and prize levels. The player who's turn it is will then get a short-time to respond. If they are correct, they win the prize and may make another selection. If they are incorrect, the question is opened up to the rest of the players, and whoever responds quickest, and correctly, will take the prize.  
 
 ## Scope
 **Inclusions**
@@ -13,7 +13,7 @@ To develop a python-based simple multiplayer online trivia game using a client-s
 - Game logic: each player will alternate in taking turns. During a player's turn, that player will choose a category and a dollar amount. The game will then respond to this player's selection by displaying a corresponding trivia question. 
 - Multiplayer Capabilities: The game will allow multiple clients to connect and play against each other in a turn-based fashion.
 - Various Error Handling (graceful handling of common errors) and informative error messages to the user
-- Synchronized game state accross all clients
+- Synchronized game state across all clients
 - Network connectivity implements either symmetric or asymmetric encryption
 - Player disconnections should be handled gracefully
 
@@ -53,13 +53,12 @@ To develop a python-based simple multiplayer online trivia game using a client-s
 
 ## Technical Requirements
 **Hardware:**
-- [Specify any hardware requirements, such as servers, networking equipment, or specific devices.]
-
+- CSU Computer Science Lab Machines
 
 **Software:**
-- [List the necessary software tools, programming languages (Python), libraries (socket, threading, etc.), and operating systems.]
 - Python
-- Socket Programming
+- Tkinter (GUI Library)
+- Socket Programming (TCP)
 - Windows 11
 - Linux
 - VSCode 
@@ -76,11 +75,13 @@ To develop a python-based simple multiplayer online trivia game using a client-s
 
 ## Assumptions
 - [State any assumptions that are being made about the project, such as network connectivity or availability of resources.]
+- Server is able to maintain an open port for clients to connect to.
+- Each client has 1 port dedicated to the game application for connection with the game server.
 
 ## Roles and Responsibilities
-- Primarlity, it is the responsibility of person to develop and test code for this project
-- Ben Alaya (Developer)
-  - Responsibilities: Developing code, testing code
+- Primarily, it is the responsibility of person to develop and test code for this project
+- Ben Ayala (Developer)
+  - Responsibilities: Developing code, testing code, focus on implementation of GUI for server and clients
 - Jeff Markham (Developer)
   - Responsibilities: Developing code, testing code 
 - Chris Beall (Developer)
@@ -89,7 +90,7 @@ To develop a python-based simple multiplayer online trivia game using a client-s
 ## Communication Plan
 - Our team's primary communication channel will be discord. 
 - Given that each sprint is two weeks long, the frequency of team meetings should be twice a week
-- Decision making will be team-based, and as such, each team member's input will be considered equally in terms of design choices, code assignment, etc
+- Decision making will be team-based, and as such, each team member's input will be considered equally in terms of design choices, code assignment, etc.
 
 ## Additional Notes
 - [Include any other relevant information or considerations that are specific to your project.]
